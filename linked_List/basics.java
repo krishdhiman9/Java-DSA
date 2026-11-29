@@ -28,7 +28,7 @@ public static void main(String[] args) {
     //head
     Head h1= new Head();
     h1.head=n1;
-    System.out.println(h1.head.data);
+    System.out.println("head of the linked list " + h1.head.data);
 
     //add new nodes data at the begining.
     node newnode = new node(3);
@@ -36,7 +36,7 @@ public static void main(String[] args) {
     h1.head=newnode;
 
     //output
-    System.out.println(h1.head.data);
+    System.out.println("adding node at the beginning " +h1.head.data);
 
     //add node at the end
     node temp = h1.head;
@@ -45,8 +45,8 @@ public static void main(String[] args) {
     }
 
     temp.next = new node(40);
-
-    System.out.println(temp.next.data);
+    System.out.println("add element at the end " +temp.next.data);
+    System.out.println("  ");
 
     //linekd list traversal
     node temmp = h1.head;
@@ -57,6 +57,8 @@ public static void main(String[] args) {
 
     //deletion at the beginning
     h1.head=h1.head.next;
-    System.out.println(h1.head.data);
+    System.out.println( "updated head "+h1.head.data);
+
+
 }
 }
