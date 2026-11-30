@@ -31,7 +31,7 @@ public static void main(String[] args) {
     System.out.println("head of the linked list " + h1.head.data);
 
     //add new nodes data at the begining.
-    node newnode = new node(3);
+    node newnode = new node(5);
     newnode.next = h1.head;
     h1.head=newnode;
 
@@ -58,7 +58,6 @@ public static void main(String[] args) {
     //deletion at the beginning
     h1.head=h1.head.next;
     System.out.println( "updated head "+h1.head.data);
-
 
 }
 }
