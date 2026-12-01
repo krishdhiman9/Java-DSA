@@ -57,7 +57,7 @@ public static void main(String[] args) {
 
     //deletion at the beginning
     h1.head=h1.head.next;
-    System.out.println( "updated head "+h1.head.data);
+    System.out.println( "updated head " + h1.head.data);
 
 }
 }
