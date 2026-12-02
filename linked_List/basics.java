@@ -54,7 +54,6 @@ public static void main(String[] args) {
         System.out.println(temmp.data);
         temmp = temmp.next;
     }
-
     //deletion at the beginning
     h1.head=h1.head.next;
     System.out.println( "updated head " + h1.head.data);
