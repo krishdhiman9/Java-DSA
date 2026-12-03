@@ -58,5 +58,11 @@ public static void main(String[] args) {
     h1.head=h1.head.next;
     System.out.println( "updated head " + h1.head.data);
 
+    node temppp = h1.head;
+    while (temppp.next.next != null) {
+        temppp = temppp.next;
+    }
+    temppp.next = null;
+
 }
 }
