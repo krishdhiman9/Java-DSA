@@ -63,6 +63,5 @@ public static void main(String[] args) {
         temppp = temppp.next;
     }
     temppp.next = null;
-
 }
 }
