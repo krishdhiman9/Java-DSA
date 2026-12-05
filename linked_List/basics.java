@@ -63,5 +63,14 @@ public static void main(String[] args) {
         temppp = temppp.next;
     }
     temppp.next = null;
+
+    System.out.println("After deletion at end:");
+
+    node current = h1.head;
+
+    while (current != null) {
+        System.out.println(current.data);
+        current = current.next;
+    }
 }
 }
