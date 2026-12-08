@@ -71,6 +71,7 @@ public static void main(String[] args) {
     while (current != null) {
         System.out.println(current.data);
         current = current.next;
+
     }
 }
 }
