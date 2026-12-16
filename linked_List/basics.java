@@ -92,6 +92,7 @@ public class basics {
 
         // print after insertion
         System.out.println("After insertion:");
+
         node print = h1.head;
         while (print != null) {
             System.out.println(print.data);
