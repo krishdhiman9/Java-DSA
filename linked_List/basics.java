@@ -97,6 +97,7 @@ public class basics {
         while (print != null) {
             System.out.println(print.data);
             print = print.next;
+
         }
     }
 }
