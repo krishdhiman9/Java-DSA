@@ -1,4 +1,3 @@
-
 package linked_List;
 
 class node {
