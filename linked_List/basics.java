@@ -94,6 +94,7 @@ public class basics {
 
         node print = h1.head;
         while (print != null) {
+            //output
             System.out.println(print.data);
             print = print.next;
         }
