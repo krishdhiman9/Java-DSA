@@ -85,7 +85,6 @@ public class basics {
         node newNode = new node(15);
 
         node Temp = h1.head;
-
         newNode.next = Temp.next;
         Temp.next = newNode;
 
