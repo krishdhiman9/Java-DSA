@@ -96,6 +96,7 @@ public class basics {
             //output
             System.out.println(print.data);
             print = print.next;
+
         }
     }
 }
